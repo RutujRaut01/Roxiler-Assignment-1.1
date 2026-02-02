@@ -1,10 +1,10 @@
-# 🌟 Store Rating System
+# Store Rating System
 
 ### A Full-Stack Web Application by **Rutuj Raut**
 
 ---
 
-## 🚀 Overview
+## Overview
 
 Welcome to the **Store Rating System**, a robust and scalable web application designed to bridge the gap between customers and store owners. This platform facilitates a transparent rating mechanism, empowering users to share their experiences while providing store owners with actionable insights.
 
@@ -12,7 +12,7 @@ Built with a focus on **performance**, **security**, and **user experience**, th
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 -   **Frontend**: React.js (Vite), TailwindCSS, Lucide React (Icons)
 -   **Backend**: Node.js, Express.js
@@ -22,31 +22,31 @@ Built with a focus on **performance**, **security**, and **user experience**, th
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 🔐 Security & Authentication
+### Security & Authentication
 -   **Role-Based Access Control (RBAC)**: Distinct flows for System Admins, Store Owners, and Normal Users.
 -   **Secure Login/Signup**: Encrypted passwords and token-based session management.
 
-### 👤 User Roles
+### User Roles
 
-#### 1. System Administrator 🛡️
+#### 1. System Administrator 
 -   **Dashboard**: Real-time statistics on users, stores, and ratings.
 -   **Management**: Full control to add Users, Stores, and assign roles.
 -   **Monitoring**: View comprehensive lists of all entities with filtering capabilities.
 
-#### 2. Store Owner 🏪
+#### 2. Store Owner 
 -   **Business Insights**: View average ratings and detailed feedback from users.
 -   **Customer Engagement**: Track who is rating your store to improve services.
 
-#### 3. Normal User 👤
+#### 3. Normal User 
 -   **Discovery**: Search and filter stores by name or address.
 -   **Interaction**: Submit, view, and modify ratings (1-5 stars).
 -   **Transparency**: See their own submitted ratings alongside the store's average.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these steps to set up the project locally.
 
@@ -57,7 +57,7 @@ Follow these steps to set up the project locally.
 ```bash
 cd backend
 npm install
-node seed.js  # ⚠️ Initializes DB and creates the Admin user
+node seed.js  #  Initializes DB and creates the Admin user
 node server.js
 ```
 > Server runs on `http://localhost:5001`
@@ -72,7 +72,7 @@ npm run dev
 
 ---
 
-## 🔑 Default Credentials
+## Default Credentials
 
 To explore the Admin features immediately:
 -   **Email**: `admin@example.com`
@@ -80,7 +80,7 @@ To explore the Admin features immediately:
 
 ---
 
-## 💡 Why This Project?
+## Why This Project?
 
 -   **Clean Architecture**: Separation of concerns with a clear MVC structure in the backend.
 -   **Scalable Database Design**: Normalized schema using Sequelize associations.
@@ -89,9 +89,8 @@ To explore the Admin features immediately:
 
 ---
 
-### 👨‍💻 Author
+### Author
 
 **Rutuj Raut**
-*Full Stack Developer*
 
 ---
