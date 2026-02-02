@@ -5,9 +5,9 @@
 
 ## Tech Stack
 
--   **Frontend**: React.js (Vite), TailwindCSS, Lucide React (Icons)
+-   **Frontend**: React.js (Vite), TailwindCSS
 -   **Backend**: Node.js, Express.js
--   **Database**: SQLite (Dev) / MySQL (Production Ready) with Sequelize ORM
+-   **Database**: MySQL (Production Ready)
 -   **Authentication**: JWT (JSON Web Tokens) & Bcrypt for secure password hashing
 -   **Architecture**: RESTful API, MVC Pattern
 
